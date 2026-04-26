@@ -200,7 +200,7 @@ export default function LoginPage({ onLogin }) {
               <input
                 autoComplete="username"
                 onChange={(event) => setIdentifier(event.target.value)}
-                placeholder="lyla.villanueva or admin@email.com"
+                placeholder="username or email"
                 style={styles.input}
                 type="text"
                 value={identifier}
