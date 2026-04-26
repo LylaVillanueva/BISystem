@@ -1,1 +1,2 @@
-# BISystem
+# BISystem Jollibee POS
+
